@@ -10,7 +10,7 @@ Building SaaS Products • Cloud Applications • Modern Web Experiences
 
 <p align="center">
   <a href="https://gihanbandara.com">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=vercel" />
+    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=vercel" />
   </a>
   <a href="mailto:gihanbandara999@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail" />
