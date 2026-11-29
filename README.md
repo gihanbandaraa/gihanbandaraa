@@ -13,7 +13,7 @@ Building SaaS Products • Cloud Applications • Modern Web Experiences
     <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=vercel" />
   </a>
   <a href="mailto:gihanbandara999@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail" />
+    <img alt="Email" src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail" />
   </a>
   <a href="https://linkedin.com/in/gihan-bandara-9978371b4">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
