@@ -26,12 +26,12 @@ Building SaaS Products • Cloud Applications • Modern Web Experiences
 
 I'm a passionate Full Stack Software Engineer who enjoys transforming ideas into production-ready software.
 
-- 🎓 BSc (Hons) Computing & Software Engineering — First Class
+- 🎓 BSc (Hons) Computing & Software Engineering 
 - 💼 Full Stack Software Engineer at NAXAG LLC
 - 🚀 Building SaaS platforms and scalable cloud solutions
 - 🌱 Currently exploring Go, Cloud Architecture, and AI integrations
 - 💬 Ask me about React, Next.js, Node.js, PostgreSQL, TypeScript, and Cloud Deployment
-- 📫 Reach me at **gihanbandara999@gmail.com**
+- 📫 Reach me at **hello@gihanbandara.com**
 - 🌐 Portfolio: **https://gihanbandara.com**
 
 ---
