@@ -40,7 +40,7 @@ I'm a passionate Full Stack Software Engineer who enjoys transforming ideas into
 ## 🛠 Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,express,go,postgres,mongodb,mysql,docker,firebase,gcp,github,git,figma,postman,vscode&perline=6" />
+<img alt="Tech stack" src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,express,go,postgres,mongodb,mysql,docker,firebase,gcp,github,git,figma,postman,vscode&perline=6" />
 </p>
 
 ---
