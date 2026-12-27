@@ -54,7 +54,7 @@ I'm a passionate Full Stack Software Engineer who enjoys transforming ideas into
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gihanbandaraa&theme=tokyonight&hide_border=true"/>
+  <img alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=gihanbandaraa&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
