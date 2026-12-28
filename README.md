@@ -100,12 +100,7 @@ I'm a passionate Full Stack Software Engineer who enjoys transforming ideas into
 
 An interactive browser terminal for everyday developer tasks. Your input stays on your device.
 
-```console
-guest@toolbox:~$ time 18:30 Colombo London
-guest@toolbox:~$ json format {"status":"ok"}
-guest@toolbox:~$ regex /[a-z]+/gi Hello world
-guest@toolbox:~$ help
-```
+[![Animated toolbox.sh demo showing JSON formatting, timestamp conversion, text comparison and UUID generation](./toolbox.gif)](https://gihanbandaraa.github.io/gihanbandaraa/)
 
 [Open the terminal ↗](https://gihanbandaraa.github.io/gihanbandaraa/)
 
