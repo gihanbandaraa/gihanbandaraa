@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>toolbox.sh | Browser terminal</title>
+  <link rel="stylesheet" href="terminal.css">
+  <script type="module" src="terminal.js"></script>
+</head>
+<body>
+  <header>
+    <a href="./"><b>&gt;_</b> toolbox.sh</a>
+    <span class="status">Local session</span>
+    <a href="https://github.com/gihanbandaraa/gihanbandaraa">GitHub ↗</a>
+  </header>
+  <main>
+    <section aria-label="Terminal">
+      <div class="bar"><span>guest@toolbox: ~</span><button id="clear">Clear</button></div>
+      <div id="screen">
+        <div id="history" role="log" aria-label="Command output">
+          <div id="welcome">
+            <pre aria-hidden="true" class="banner">████████╗ ██████╗  ██████╗ ██╗     ██████╗  ██████╗ ██╗  ██╗
+╚══██╔══╝██╔═══██╗██╔═══██╗██║     ██╔══██╗██╔═══██╗╚██╗██╔╝
+   ██║   ██║   ██║██║   ██║██║     ██████╔╝██║   ██║ ╚███╔╝
+   ██║   ██║   ██║██║   ██║██║     ██╔══██╗██║   ██║ ██╔██╗
+   ██║   ╚██████╔╝╚██████╔╝███████╗██████╔╝╚██████╔╝██╔╝ ██╗
+   ╚═╝    ╚═════╝  ╚═════╝ ╚══════╝╚═════╝  ╚═════╝ ╚═╝  ╚═╝</pre>
+            <p>Type <strong>help</strong> or choose a command. Your input stays in this browser.</p>
+          </div>
+        </div>
+        <form>
+          <label for="command">guest<span>@toolbox</span>:~$</label>
+          <textarea id="command" rows="1" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="Enter a command"></textarea>
+          <button type="submit">Run ↵</button>
+        </form>
+      </div>
+      <footer>Tab to complete · ↑ ↓ history · Shift + Enter for a new line</footer>
+    </section>
+    <aside aria-label="Commands">
+      <h2>Commands</h2>
+      <div id="commands"></div>
+    </aside>
+  </main>
+</body>
+</html>
