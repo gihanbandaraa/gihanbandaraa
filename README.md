@@ -96,16 +96,18 @@ I'm a passionate Full Stack Software Engineer who enjoys transforming ideas into
 
 ---
 
-## 💡 Fun Fact
+## [>_ toolbox.sh](https://gihanbandaraa.github.io/gihanbandaraa/)
 
-```javascript
-while(alive) {
-    learn();
-    build();
-    improve();
-    repeat();
-}
+An interactive browser terminal for everyday developer tasks. Your input stays on your device.
+
+```console
+guest@toolbox:~$ time 18:30 Colombo London
+guest@toolbox:~$ json format {"status":"ok"}
+guest@toolbox:~$ regex /[a-z]+/gi Hello world
+guest@toolbox:~$ help
 ```
+
+[Open the terminal ↗](https://gihanbandaraa.github.io/gihanbandaraa/)
 
 ---
 
