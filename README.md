@@ -49,12 +49,12 @@ I'm a passionate Full Stack Software Engineer who enjoys transforming ideas into
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gihanbandaraa&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gihanbandaraa&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=gihanbandaraa&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=gihanbandaraa&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=gihanbandaraa&theme=tokyonight&hide_border=true"/>
+  <img alt="GitHub contribution streak" src="https://img.shields.io/badge/Streak%20on%20Dec%2028-36%20days-70a5fd?style=for-the-badge&logo=github&labelColor=1a1b27"/>
 </p>
 
 ---
